@@ -4,6 +4,8 @@ A reproduction of the maze transformer from *Looped Weight-Space Programming: LL
 
 The paper has an LLM write one step of breadth-first search directly into the weights of a small transformer block, then loops that block as many times as the maze needs. Nothing is trained. We rebuilt the maze transformer from the formulas in the paper's Appendix B, in numpy, and re-ran the paper's main claims on a laptop CPU.
 
+**Built from the paper alone.** The authors release their code and weights on GitHub. We did not open, download or use them. Every weight and every line of the forward pass here comes from the paper's text.
+
 **Interactive write-up:** [Written, not trained](https://app.bike4mind.com/p/u/6539a090c2f71a8ee2c1bc3a/written-not-trained), which replays a test maze loop by loop from the transformer's own hidden state.
 
 ## Results
