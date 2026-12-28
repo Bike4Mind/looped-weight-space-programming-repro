@@ -1,0 +1,3 @@
+maze 0: 224 loops, dense correct True, max |dense - window| over all states 0.0e+00
+maze 1: 238 loops, dense correct True, max |dense - window| over all states 0.0e+00
+maze 2: 220 loops, dense correct True, max |dense - window| over all states 0.0e+00

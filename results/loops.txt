@@ -1,0 +1,1 @@
+readout identical at R, 2R, 4R (1800, 3600, 7200 loops, no early stop): 50/50; correct at 4R: 50/50

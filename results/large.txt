@@ -1,0 +1,4 @@
+60x60: path 238 steps, fixed after 477 loops, exact True, 4s
+100x100: path 224 steps, fixed after 449 loops, exact True, 11s
+200x200: path 433 steps, fixed after 867 loops, exact True, 83s
+400x400: path 853 steps, fixed after 1707 loops, exact True, 651s
