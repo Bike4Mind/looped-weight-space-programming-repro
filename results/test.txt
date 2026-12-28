@@ -1,0 +1,12 @@
+  100/1000  exact 100  shortest 100  64s
+  200/1000  exact 200  shortest 200  146s
+  300/1000  exact 300  shortest 300  237s
+  400/1000  exact 400  shortest 400  308s
+  500/1000  exact 500  shortest 500  375s
+  600/1000  exact 600  shortest 600  443s
+  700/1000  exact 700  shortest 700  509s
+  800/1000  exact 800  shortest 800  571s
+  900/1000  exact 900  shortest 900  641s
+  1000/1000  exact 1000  shortest 1000  709s
+test: marks a shortest path 1000/1000, equals the reference answer 1000/1000
+state fixed after loop: median 225, max 307 (R = 2n = 1800)

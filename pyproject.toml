@@ -1,0 +1,16 @@
+[project]
+name = "looped-weight-space-programming-repro"
+version = "0.1.0"
+description = "Reproduction of the written maze transformer from Looped Weight-Space Programming (arXiv 2612.41432)"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "C4", "UP"]
+ignore = ["E741"]
+
+[tool.pyright]
+include = ["maze_wsp.py", "gen_page.py", "check.py"]
